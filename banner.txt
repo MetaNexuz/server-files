@@ -1,0 +1,18 @@
+============================================================
+*** ZUGRIFF BESCHRÄNKT / ACCESS RESTRICTED ***
+============================================================
+
+Willkommen beim SSH-Dienst von blackzspace.de.
+
+Dieses System ist Eigentum von blackzspace.de und ist NUR für
+autorisierte Benutzer bestimmt.
+
+Unautorisierter Zugriff ist STRENG VERBOTEN und wird protokolliert.
+Alle Aktivitäten werden überwacht und aufgezeichnet.
+Durch die Fortsetzung stimmen Sie der Überwachung zu.
+
+Unauthorized access is STRICTLY FORBIDDEN and will be logged.
+All activities are monitored and recorded.
+By continuing, you consent to this monitoring.
+
+============================================================
